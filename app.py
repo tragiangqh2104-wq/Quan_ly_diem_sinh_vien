@@ -106,5 +106,5 @@ st.pyplot(fig)
 # 9. Thông tin người tạo
 st.markdown("---")
 
-st.caption("Người thực hiện: "Nguyễn Thị Trà Giang"")
+st.caption("Người thực hiện: Nguyễn Thị Trà Giang")
 st.caption("MSSV: 044308006211")
